@@ -1,0 +1,6 @@
+{
+  "name": "SPARKING! NOVA — 3D Anime Arena Fighter",
+  "description": "Juego de combate 3D cel-shaded inspirado en Dragon Ball Sparking Zero con transformaciones, auras puntiagudas, escenarios 3D y creador ilimitado de personajes Z Warriors.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
